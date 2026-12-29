@@ -145,7 +145,8 @@ h3 { margin: 0; font-size: 1.1rem; }
 
 .spot-list {
   margin: 0;
-  padding-left: 1.5rem;
+  padding-left: 0;
+  list-style: none; /* 自動で付く番号を非表示 */
 }
 .spot-list li { padding: 5px 0 5px 3px; }
 .spot-list a { text-decoration: underline; text-underline-offset: 3px; }
