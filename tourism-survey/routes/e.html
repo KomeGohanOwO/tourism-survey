@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ルートE：観光スケジュール</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/routes-data.js" defer></script>
+  <script src="../js/page.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">TOURISM SCHEDULE</p>
+      <h1 id="page-title">観光スケジュール</h1>
+      <p class="lead" id="page-description"></p>
+      <nav class="page-nav"><a href="../index.html">← ルート一覧に戻る</a></nav>
+    </div>
+  </header>
+  <main class="container page-content">
+    <div class="route-layout" id="route-layout" data-routes="E"></div>
+  </main>
+  <footer class="site-footer"><div class="container">観光スケジュール確認ページ</div></footer>
+
+  <div class="image-modal" id="image-modal" aria-hidden="true" role="dialog" aria-label="ルート画像の拡大表示">
+    <button class="modal-close" type="button" aria-label="閉じる">×</button>
+    <img id="modal-image" alt="">
+  </div>
+</body>
+</html>
