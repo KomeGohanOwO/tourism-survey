@@ -1,7 +1,9 @@
 /* 共通ページ描画・画像拡大 */
 (function () {
-  const params = new URLSearchParams(location.search);
-  const routeIds = (params.get("routes") || "A").split("-").map(x => x.trim().toUpperCase());
+  const layout = document.getElementById("route-layout");
+  const routeIds = (layout.dataset.routes || "A")
+    .split("-")
+    .map(x => x.trim().toUpperCase());
   const routes = routeIds.map(id => ({ id, data: window.ROUTES[id] })).filter(x => x.data);
 
   const title = routeIds.length === 1
@@ -14,7 +16,7 @@
     routeIds.length === 1 ? "観光スケジュールの詳細を確認してください。" :
     "それぞれのルートを確認し、違いを比較してください。";
 
-  const layout = document.getElementById("route-layout");
+  
   if (routes.length === 1) layout.classList.add("single-route");
 
   routes.forEach(({ id, data }) => {
