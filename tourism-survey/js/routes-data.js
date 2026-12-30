@@ -5,7 +5,7 @@
  */
 window.ROUTES = {
   A: {
-    title: "ルートA",
+    title: "ルートA", // はこぶらのこれが王道ルート（一部変更）
     image: "../images/route-a.png",
     totalTime: "6時間30分",
     distance: "4.7 km",
@@ -25,45 +25,52 @@ window.ROUTES = {
     ]
   },
   B: {
-    title: "ルートB",
+    title: "ルートB",  // 歴史とスポット身体を重視
     image: "../images/route-b.png",
-    totalTime: "8時間",
-    distance: "6.1 km",
+    totalTime: "6時間55分",
+    distance: "5.1 km",
     spots: [
-      { name: "函館駅", time: "09:00 出発", url: "https://www.hakodate.travel/" },
-      { name: "スポットD（名称を変更）", time: "09:30〜10:15（滞在45分）", url: "https://www.hakodate.travel/" },
-      { name: "スポットB（名称を変更）", time: "10:35〜11:15（滞在40分）", url: "https://www.hakodate.travel/" },
-      { name: "スポットE（名称を変更）", time: "11:35〜12:15（滞在40分）", url: "https://www.hakodate.travel/" }
+      { name: "函館駅", time: "09:00 出発", url:"https://www.hakobura.jp/spots/902" },
+      { name: "１：市立函館博物館郷土資料館", time: "09:29〜10:59（滞在30分）", url: "https://www.hakobura.jp/spots/536" },
+      { name: "２：函館市旧イギリス領事館", time: "10:04〜10:53（滞在45分）", url: "https://www.hakobura.jp/spots/507" },
+      { name: "３：函館市文学館", time: "10:53〜11:43（滞在50分）", url: "https://www.hakobura.jp/spots/541" },
+      { name: "４：五島軒本店 レストラン雪河亭", time: "11:51〜12:51（滞在60分）", url: "https://www.hakobura.jp/spots/43" },
+      { name: "５：手作りソフト 大三坂", time: "12:56〜13:06（滞在10分）", url: "https://www.hakobura.jp/spots/130" },
+      { name: "６：カトリック元町教会", time: "13:07〜13:37（滞在30分）", url: "https://www.hakobura.jp/spots/513" },
+      { name: "７：函館ハリストス正教会", time: "13:41〜14:11（滞在30分）", url:"https://www.hakobura.jp/spots/524" },
+      { name: "８：茶房 菊泉", time: "14:15〜15:00（滞在45分）", url:"https://www.hakobura.jp/spots/97" },
+      { name: "９：カール・レイモン歴史展示館", time: "15:06〜15:26（滞在20分）", url:"https://www.hakobura.jp/spots/656" },
+      { name: "函館駅", time: "15:55 到着", url:"https://www.hakobura.jp/spots/902" }
     ]
   },
   C: {
-    title: "ルートC",
+    title: "ルートC", // 歴史とスポット精神を重視
     image: "../images/route-c.png",
     totalTime: "8時間",
     distance: "5.8 km",
     spots: [
-      { name: "函館駅", time: "09:00 出発", url: "https://www.hakodate.travel/" },
-      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakodate.travel/" }
+      { name: "函館駅", time: "09:00 出発", url: "https://www.hakobura.jp/spots/902" },
+      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakobura.jp/spots/902" }
     ]
   },
   D: {
-    title: "ルートD",
+    title: "ルートD", // 歴史と移動身体を重視
     image: "../images/route-d.png",
     totalTime: "8時間",
     distance: "5.6 km",
     spots: [
-      { name: "函館駅", time: "09:00 出発", url: "https://www.hakodate.travel/" },
-      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakodate.travel/" }
+      { name: "函館駅", time: "09:00 出発", url: "https://www.hakobura.jp/spots/902" },
+      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakobura.jp/spots/902" }
     ]
   },
   E: {
-    title: "ルートE",
+    title: "ルートE", //　歴史，スポット身体，スポット精神を重視
     image: "../images/route-e.png",
     totalTime: "8時間",
     distance: "5.9 km",
     spots: [
-      { name: "函館駅", time: "09:00 出発", url: "https://www.hakodate.travel/" },
-      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakodate.travel/" }
+      { name: "函館駅", time: "09:00 出発", url: "https://www.hakobura.jp/spots/902" },
+      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakobura.jp/spots/902" }
     ]
   }
 };
