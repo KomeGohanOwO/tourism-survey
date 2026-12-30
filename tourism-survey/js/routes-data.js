@@ -82,11 +82,21 @@ window.ROUTES = {
   E: {
     title: "ルートE", //　歴史，スポット身体，スポット精神を重視
     image: "../images/route-e.png",
-    totalTime: "8時間",
-    distance: "5.9 km",
+    totalTime: "6時間50分",
+    distance: "6.3 km",
     spots: [
       { name: "函館駅", time: "09:00 出発", url: "https://www.hakobura.jp/spots/902" },
-      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakobura.jp/spots/902" }
+      { name: "１：真宗大谷派 函館別院（東本願寺）", time: "09:29〜09:44（滞在15分）", url: "https://www.hakobura.jp/spots/526" }, 
+      { name: "２：函館聖ヨハネ教会", time: "09:48〜10:28（滞在40分）", url: "https://www.hakobura.jp/spots/525" },
+      { name: "３：船魂神社", time: "10:14〜10:29（滞在15分）", url: "https://www.hakobura.jp/spots/646" },
+      { name: "４：旧函館区公会堂", time: "10:36〜11:16（滞在40分）", url: "https://www.hakobura.jp/spots/512" },
+      { name: "５：Jolly Jellyfish 元町公園店", time: "11:18〜12:18（滞在60分）", url: "https://www.hakobura.jp/spots/306" },
+      { name: "６：函館市北方民族資料館", time: "12:26〜13:16（滞在50分）", url: "https://www.hakobura.jp/spots/534" },
+      { name: "７：日本基督教団函館教会", time: "13:22〜13:52（滞在30分）", url: "https://www.hakobura.jp/spots/514" },
+      { name: "８：旧岡本邸", time: "13:56〜14:01（滞在5分）", url: "https://www.hakobura.jp/spots/614" },
+      { name: "９：カール・レイモン歴史展示館", time: "14:05〜14:25（滞在20分）", url:"https://www.hakobura.jp/spots/656" },
+      { name: "１０：茶房 ひし伊", time: "14:34〜15:19（滞在45分）", url: "https://www.hakobura.jp/spots/88" },
+      { name: "函館駅", time: "15:50 到着", url:"https://www.hakobura.jp/spots/902" }
     ]
   }
 };
