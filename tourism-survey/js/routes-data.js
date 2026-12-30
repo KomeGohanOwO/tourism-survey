@@ -46,11 +46,20 @@ window.ROUTES = {
   C: {
     title: "ルートC", // 歴史とスポット精神を重視
     image: "../images/route-c.png",
-    totalTime: "8時間",
-    distance: "5.8 km",
+    totalTime: "6時間53分",
+    distance: "5.7 km",
     spots: [
-      { name: "函館駅", time: "09:00 出発", url: "https://www.hakobura.jp/spots/902" },
-      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakobura.jp/spots/902" }
+      { name: "函館駅", time: "09:00 出発", url:"https://www.hakobura.jp/spots/902" },
+      { name: "１：真宗大谷派 函館別院（東本願寺）", time: "09:29〜09:44（滞在15分）", url: "https://www.hakobura.jp/spots/526" },
+      { name: "２：船魂神社", time: "9:50〜10:05（滞在15分）", url: "https://www.hakobura.jp/spots/646" },
+      { name: "３：旧函館区公会堂", time: "10:12〜10:52（滞在40分）", url: "https://www.hakobura.jp/spots/512" },
+      { name: "４：ペリー提督来航記念碑", time: "10:57〜11:07（滞在10分）", url: "https://www.hakobura.jp/spots/564" },
+      { name: "５：旧相馬家住宅", time: "11:10〜11:50（滞在40分）", url: "https://www.hakobura.jp/spots/491" },
+      { name: "６：五島軒本店 レストラン雪河亭", time: "11:59〜12:59（滞在60分）", url: "https://www.hakobura.jp/spots/43" },
+      { name: "７：市立函館博物館郷土資料館", time: "13:07〜13:37（滞在30分）", url: "https://www.hakobura.jp/spots/536" },
+      { name: "８：函館市北方民族資料館", time: "13:41〜14:31（滞在50分）", url: "https://www.hakobura.jp/spots/534" },
+      { name: "９：函館市文学館", time: "14:33〜15:23（滞在50分）", url: "https://www.hakobura.jp/spots/541" },
+      { name: "函館駅", time: "15:53 到着", url:"https://www.hakobura.jp/spots/902" }
     ]
   },
   D: {
