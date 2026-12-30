@@ -65,11 +65,18 @@ window.ROUTES = {
   D: {
     title: "ルートD", // 歴史と移動身体を重視
     image: "../images/route-d.png",
-    totalTime: "8時間",
-    distance: "5.6 km",
+    totalTime: "6時間49分",
+    distance: "3.8 km",
     spots: [
       { name: "函館駅", time: "09:00 出発", url: "https://www.hakobura.jp/spots/902" },
-      { name: "スポット名を変更", time: "09:30〜10:15（滞在45分）", url: "https://www.hakobura.jp/spots/902" }
+      { name: "１：函館市北方民族資料館", time: "09:33〜10:23（滞在50分）", url: "https://www.hakobura.jp/spots/534" },
+      { name: "２：函館市文学館", time: "10:25〜11:15（滞在50分）", url: "https://www.hakobura.jp/spots/541" },
+      { name: "３：函館港末広緑地", time: "11:18〜11:33（滞在15分）", url: "https://www.hakobura.jp/spots/686" },
+      { name: "４：ラッキーピエロ ベイエリア本店", time: "11:34〜12:34（滞在60分）", url: "https://www.hakobura.jp/spots/71" },
+      { name: "５：観光遊覧船ブルームーン", time: "12:37〜13:37（滞在60分）", url: "https://www.hakobura.jp/spots/364" },
+      { name: "６：金森赤レンガ倉庫", time: "13:39〜14:39（滞在60分）", url: "https://www.hakobura.jp/spots/899" },
+      { name: "７：はこだて明治館", time: "14:44〜15:29（滞在45分）", url: "https://www.hakobura.jp/spots/763" },
+      { name: "函館駅", time: "15:49 到着", url:"https://www.hakobura.jp/spots/902" }
     ]
   },
   E: {
